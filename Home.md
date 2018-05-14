@@ -14,3 +14,4 @@ Useful Links:
 * [PyDev Tips & Tricks](http://www.pydev.org/manual_101_tips.html)
 * [Python Download](https://www.python.org/downloads/)
 * [jinja2.exceptions.TemplateNotFound](https://stackoverflow.com/questions/23327293/flask-raises-templatenotfound-error-even-though-template-file-exists/23327418)
+* [How to Push/upload Eclipse Project to GitHub](http://imtilab.blogspot.com/2016/10/how-to-pushupload-eclipse-project-to.html)
